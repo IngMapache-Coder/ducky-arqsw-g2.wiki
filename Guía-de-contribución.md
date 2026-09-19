@@ -1,27 +1,7 @@
 <html><head></head><body><h1>Guía de contribución — Ducky</h1>
 <p><strong>Arquitectura de Software · UFPS · 2026-II · Grupo 2</strong></p>
 <p>Este documento define <strong>cómo se nombran las ramas</strong> y <strong>cómo se escriben los commits</strong> en el repositorio de código.</p>
-<blockquote>
-<p>La documentación del proyecto (ADR, diagramas, escenarios de calidad, entregas) vive en la <a href="https://claude.ai/wiki">Wiki</a> y no se versiona aquí.</p>
-</blockquote>
 <hr>
-<h2>1. Ramas</h2>
-<h3>Ramas permanentes</h3>
-
-Rama | Propósito
--- | --
-main | Versión estable. Solo recibe merges desde develop.
-develop | Integración del trabajo en curso. Base de todas las ramas nuevas.
-
-</body></html># Guía de contribución — Ducky
-
-**Arquitectura de Software · UFPS · 2026-II · Grupo 2**
-
-Este documento define **cómo se nombran las ramas** y **cómo se escriben los commits** en el repositorio de código.
-
-> La documentación del proyecto (ADR, diagramas, escenarios de calidad, entregas) vive en la [[Wiki](https://claude.ai/wiki)](../../wiki) y no se versiona aquí.
-
----
 
 ## 1. Ramas
 
