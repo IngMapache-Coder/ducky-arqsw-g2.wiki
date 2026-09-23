@@ -1,3 +1,6 @@
+
+
+
 workspace "Billetera digital de bajo monto" "Vista C4 de contenedores para la transferencia entre usuarios (RF-03)" {
     model {
         remitente = person "Usuario remitente" "Solicita una transferencia mediante el numero celular del destinatario."
@@ -103,3 +106,7 @@ workspace "Billetera digital de bajo monto" "Vista C4 de contenedores para la tr
         }
     }
 }
+
+
+
+
