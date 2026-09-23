@@ -1,1 +1,3 @@
-<img width="2500" height="1000" alt="DiagramaC4" src="https://github.com/user-attachments/assets/edfcda01-8042-43ea-854d-27854efcde0a" />
+
+<img width="5640" height="2414" alt="DiagramaC4" src="https://github.com/user-attachments/assets/f917ae26-fa6d-4b22-b5da-73184d94c455" />
+
