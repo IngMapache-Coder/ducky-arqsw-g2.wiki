@@ -1,0 +1,1 @@
+Actividad por grupos: del flujo al patrón
