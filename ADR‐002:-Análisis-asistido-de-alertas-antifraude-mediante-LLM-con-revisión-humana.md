@@ -92,7 +92,7 @@ sequenceDiagram
 
 ## Cómo se mide que funciona
 
-Se propone un conjunto reproducible de **30 casos sintéticos**, detallados en el archivo complementario `casos-evaluacion-ADR-002.csv`. Los indicadores son ficticios y no proceden de operaciones reales. Las etiquetas esperadas son decisiones de prueba del equipo, no determinaciones legales de fraude.
+Se propone un conjunto reproducible de 30 casos sintéticos, detallados en el [archivo de evaluación del ADR-002](https://github.com/IngMapache-Coder/ducky-arqsw-g2/blob/develop/docs/adr/casos-evaluacion-ADR-002.csv?utm_source=chatgpt.com), disponible en el repositorio dentro de docs/adr/. Los indicadores son ficticios y no proceden de operaciones reales. Las etiquetas esperadas son decisiones de prueba del equipo, no determinaciones legales de fraude.
 
 **Diseño de la evaluación:**
 
